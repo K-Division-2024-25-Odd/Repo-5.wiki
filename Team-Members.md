@@ -1,14 +1,1 @@
-# name
-Shreyas
-Lokender
-Shrusti
-Keerthi
-Rajesh
-
-## Roll No
-1159
-1130
-1151
-1110
-1109
-
+![Screenshot (45)](https://github.com/user-attachments/assets/150628cc-7429-43e0-bdd7-fae754db1c3e)
