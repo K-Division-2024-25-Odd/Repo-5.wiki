@@ -17,4 +17,6 @@ Acrylic sheet |   |   |   |   |   | 1 | 0.0595 | 117 | 6.9615 |  
   |   |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   | Total embodied energy=34.473MJ |  
 
+Instead of Acrylic sheet we can use Polypropylene it comes in varies thickness and sheet is more flexible and more rigid and its  unit embodied energy 64 MJ/kg.
+
 
