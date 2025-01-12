@@ -18,7 +18,9 @@ Acrylic sheet |   |   |   |   |   | 1 | 0.0595 | 117 | 6.9615 |  
   |   |   |   |   |   |   |   |   | Total embodied energy=34.473MJ |  
 
 Instead of Acrylic sheet we can use Polypropylene it comes in varies thickness and sheet is more flexible and more rigid and its  unit embodied energy 64 MJ/kg.
+
 Polypropylene sheets are available in a range of thicknesses, from 0.25 mm to 30 mm. They are known for their durability, toughness, and resistance to chemicals.
+
  Here are some other properties of polypropylene sheets: 
 
 Strength: Polypropylene sheets are strong and have good mechanical properties. 
